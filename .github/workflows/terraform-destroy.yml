@@ -11,7 +11,7 @@ env:
   TF_WORKSPACE: "learn-terraform-github-actions"
   CONFIG_DIRECTORY: "./"
 
-  jobs:
+jobs:
   terraform:
       name: "Terraform Destroy"
     runs-on: ubuntu-latest
