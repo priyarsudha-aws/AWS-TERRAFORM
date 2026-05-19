@@ -23,14 +23,14 @@ env:
       - name: Checkout
         uses: actions/checkout@v3
 
-      - name: Upload Configuration
+      /*- name: Upload Configuration
         uses: hashicorp/tfc-workflows-github/actions/upload-configuration@v1.0.0
         id: destroy-upload
         with:
           workspace: ${{ env.TF_WORKSPACE }}
           directory: ${{ env.CONFIG_DIRECTORY }}
           speculative: true
-
+      */
       - name: Terraform destroy
         run: 
           terraform destroy -auto-approve
