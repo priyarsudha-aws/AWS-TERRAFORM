@@ -18,13 +18,13 @@ terraform {
     organization = "PriyaAutomation"
 
     workspaces {
-      name = "learn-terraform-github-actions"
+      name = "AWS_TERRAFORM"
     }
   }
 }
 
 provider "aws" {
-  region = "us-west-2"
+  region = "us-east-1"
 }
 
 resource "random_pet" "sg" {}
