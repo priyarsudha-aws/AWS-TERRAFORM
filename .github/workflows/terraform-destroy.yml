@@ -18,7 +18,7 @@ jobs:
       # so GitHub can check out this repo using the default github.token
       steps:
         - name: Checkout
-          uses: actions/checkout@v3
+          uses: actions/checkout@v7
 
         - name: Terraform destroy
           run: 
